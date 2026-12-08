@@ -1,5 +1,3 @@
 /rust/target/
 /rust/vendor/
 /rust/.cargo/
-*.test
-*.out
