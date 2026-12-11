@@ -57,16 +57,19 @@ The Go implementation of the same design lives in
 
 ## About the names
 
-These crates are published as **`runink-runi-*`**. The shorter `runi-*` prefix is
-shared with unrelated projects on crates.io, which made our crates look like
+The crates here are named **`runink-runi-*`**. The shorter `runi-*` prefix is
+shared with unrelated projects on crates.io, which made ours look like
 components of someone else's library collection.
 
-Each crate keeps its original library name, so the rename costs you nothing in
-source. Alias the dependency and every existing `use` keeps working:
+**They are not published to crates.io**, so `runink-runi-barn` is not a name you
+can depend on today. This repository is the source: build from it, or vendor it.
 
 ```toml
-runi-barn = { package = "runink-runi-barn", version = "0.2" }
+runi-barn = { package = "runink-runi-barn", path = "rust/crates/runink-runi-barn" }
 ```
+
+Each crate keeps its original library name, so every existing `use runi_barn::`
+keeps working through that alias.
 
 ## What BARN is not
 
