@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://docs.runink.org/barn/">Documentation</a> ·
-  <a href="https://crates.io/crates/runink-runi-barn">crates.io</a> ·
   <a href="LICENSE">Apache-2.0</a>
 </p>
 
@@ -29,7 +28,7 @@ query, not an archaeology project.
 A single-node install — the engine, a read-only SQL endpoint and a sample table,
 on one Linux machine, touching nothing outside your home directory — is
 described in the
-[quickstart](https://docs.runink.org/barn/user-guide/quickstart/), including how
+[documentation](https://docs.runink.org/barn/), including how
 to verify the release signature before you run anything.
 
 > **Installer status, December 2026.** The published 0.1.0 installer fails to
@@ -37,9 +36,7 @@ to verify the release signature before you run anything.
 > signed checksum; until then the quickstart is the honest account of what
 > works. Using the library crates directly is unaffected.
 
-Already have data somewhere else? The
-[migration guides](https://docs.runink.org/barn/user-guide/migrating-to-barn/)
-have verified, runnable export recipes.
+Migration guides for bringing data in from elsewhere are published alongside it.
 
 ## What is in this repository
 
