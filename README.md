@@ -36,7 +36,9 @@ to verify the release signature before you run anything.
 > signed checksum; until then the quickstart is the honest account of what
 > works. Using the library crates directly is unaffected.
 
-Migration guides for bringing data in from elsewhere are published alongside it.
+Already have data somewhere else? The
+[migration guides](https://docs.runink.org/barn/user-guide/migrating-to-barn/)
+have verified, runnable export recipes for the usual sources.
 
 ## What is in this repository
 
