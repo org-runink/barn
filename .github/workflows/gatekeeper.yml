@@ -1,0 +1,26 @@
+# Org-wide security gate: secret scan, workflow security lint, credential
+# checks and dependency review, reported as ONE status check,
+# "gatekeeper / gatekeeper", for the branch rule to require.
+# Checks, inputs and allowlisting: https://github.com/org-runink/.github
+name: gatekeeper
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: gatekeeper-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gatekeeper:
+    permissions:
+      contents: read
+    uses: org-runink/.github/.github/workflows/gatekeeper.yml@49af9c91b65dc179d32daff7dd56edbb5ee4c72b # main
+    secrets:
+      app-private-key: ${{ secrets.APP_PRIVATE_KEY }}
+    with:
+      app-id: ${{ vars.APP_ID }}
